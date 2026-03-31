@@ -1,0 +1,142 @@
+/* 
+   🎨 Modern Decor & Painting - Premium Vibe Code
+   Vibe: Minimalist, Luxurious, Airy.
+   Palette: Soft White, Marble Grey, Accent Gold.
+*/
+
+:root {
+    --bg-light: 0 0% 98%;          /* Light Grey-White */
+    --accent-grey: 210 10% 23%;    /* Sophisticated Slate */
+    --accent-gold: 45 60% 45%;     /* Subtle Gold accent */
+    --text-primary: 210 10% 15%;
+    --text-secondary: 210 10% 45%;
+    
+    --shadow-soft: 0 10px 40px rgba(0,0,0,0.05);
+    --border-light: 210 10% 90%;
+}
+
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(var(--bg-light));
+    color: hsl(var(--text-primary));
+    font-family: 'Outfit', 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+/* 🏢 Typography */
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.01em; }
+
+/* 🔱 Header & Branding */
+nav {
+    padding: 2rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border-bottom: 1px solid hsl(var(--border-light));
+}
+
+.logo { font-size: 1.5rem; font-weight: 800; color: hsl(var(--accent-grey)); }
+
+/* 🌟 Hero Section */
+.hero {
+    padding: 10rem 5%;
+    text-align: center;
+    background: linear-gradient(135deg, #fff 0%, #f9f9fb 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* 📍 Contact Number in Background Style */
+.contact-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 15rem;
+    font-weight: 900;
+    color: rgba(0,0,0,0.02);
+    z-index: 0;
+    user-select: none;
+    white-space: nowrap;
+}
+
+.hero-content { position: relative; z-index: 1; }
+
+.hero h1 {
+    font-size: 4rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: hsl(var(--accent-grey));
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: hsl(var(--text-secondary));
+    margin-bottom: 3rem;
+}
+
+/* 💎 Services Grid */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    padding: 6rem 0;
+}
+
+.service-card {
+    background: white;
+    padding: 3rem;
+    border-radius: 24px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid hsl(var(--border-light));
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover { transform: translateY(-10px); border-color: hsl(var(--accent-gold), 0.3); }
+
+/* 🖼️ Portfolio Grid */
+.portfolio { padding: 6rem 0; background: #fff; }
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 4rem;
+}
+
+.portfolio-item {
+    aspect-ratio: 1;
+    background: #f0f0f5;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+/* 📞 CTA Button */
+.cta-button {
+    background: hsl(var(--accent-grey));
+    color: white;
+    padding: 1.2rem 3rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 100px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background: hsl(var(--accent-gold));
+    box-shadow: 0 10px 40px hsla(var(--accent-gold), 0.3);
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.8rem; }
+    .contact-bg { font-size: 5rem; }
+}
